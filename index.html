@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>U.E. Eduardo Abaroa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <img src="escudo.jpg" alt="Escudo" class="escudo">
+      <div class="titulo-ue">
+        <div>U.E.</div>
+        <div class="nombre">EDUARDO ABAROA</div>
+      </div>
+      <nav class="menu-desplegable-top">
+        <button class="menu-toggle" id="menuToggle">☰</button>
+        <div class="menu-content">
+          <a href="#inicio">Inicio</a>
+          <a href="#nuestro-colegio">Nuestro colegio</a>
+          <a href="#actividades">Actividades</a>
+          <a href="#charlas">Charlas</a>
+          <a href="#calendario">Calendario</a>
+          <a href="colegio.html" class="link-page">Ir a página Colegio »</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- PANTALLA INICIAL: botones de borde a borde, uno debajo de otro -->
+  <main id="inicio" class="main-hero">
+    <h1 class="hero-title">Bienvenidos a U.E. EDUARDO ABAROA</h1>
+
+    <!-- BOTONES de ancho completo (borde a borde) centrados -->
+    <div class="full-buttons">
+      <button class="full-btn" id="btnNuestro">Nuestro colegio ▾</button>
+      <button class="full-btn" id="btnActividades">Actividades ▾</button>
+      <button class="full-btn" id="btnCalendario">Calendario ▾</button>
+    </div>
+  </main>
+
+  <!-- OVERLAY MENU: NUESTRO COLEGIO (sobre la misma página) -->
+  <div class="overlay" id="overlayColegio" aria-hidden="true">
+    <div class="overlay-panel">
+      <div class="overlay-header">
+        <input type="search" id="searchColegio" placeholder="Buscar...">
+        <button class="close-overlay" data-close="overlayColegio">✕</button>
+      </div>
+
+      <div class="overlay-body">
+        <ul class="overlay-list">
+          <li><a href="colegio.html">Nuestro colegio (abrir página)</a></li>
+          <li><a href="#bienvenidos" class="scroll-to">Bienvenidos</a></li>
+          <li><a href="#historia" class="scroll-to">Historia</a></li>
+          <li><a href="#perfil" class="scroll-to">Perfil y direcciones</a></li>
+        </ul>
+
+        <section id="bienvenidos" class="overlay-section">
+          <h2>Bienvenidos</h2>
+          <div class="banner-placeholder"> <!-- imagen editable -->
+            <img src="bien1.jpg" alt="Banner Bienvenidos">
+          </div>
+          <p>¡Bienvenidos a la página web del Colegio Eduardo Abaroa! Este espacio ha sido creado para fortalecer la comunicación entre estudiantes, padres de familia, maestros y la comunidad educativa. Aquí encontrarás información actualizada sobre actividades, noticias y recursos escolares que reflejan nuestro compromiso con la educación y el desarrollo integral de nuestros estudiantes.</p>
+          <h3>Misión</h3>
+          <p>
+            Brindar una educación de calidad que promueva el aprendizaje significativo, la formación en valores y el desarrollo integral de los estudiantes. El Colegio Eduardo Abaroa se compromete a formar personas responsables, solidarias y con pensamiento crítico, capaces de aportar positivamente a la sociedad, fomentando el uso de la tecnología, la participación activa y el respeto por el entorno y la diversidad.</p>
+          <h3>Visión</h3>
+          <p>
+            Ser una institución educativa modelo, reconocida por el desarrollo integral de sus estudiantes y la formación de ciudadanos responsables, críticos y comprometidos con el progreso de su comunidad y del país. El Colegio Eduardo Abaroa busca fomentar valores, habilidades tecnológicas y una educación inclusiva e innovadora que prepare a los estudiantes para los retos del futuro.</p>
+        </section>
+
+        <section id="historia" class="overlay-section">
+          <h2>Historia</h2>
+          <p>El Colegio Nacional Mixto Eduardo Abaroa fue fundado oficialmente el 3 de febrero de 1994, durante la inauguración de la nueva gestión educativa. En el acto participaron autoridades municipales, campesinas y parroquiales, junto a padres de familia y maestros, bajo la dirección del profesor Nicanor Tejerina, director del Núcleo Manuel Asencio Padilla. También colaboraron docentes como Luis Ortuño, Carlos Guerra Palenque, Paulino Palacios, Concepción Cuellar y Guiber Ruiz, entre otros. La fundación fue oficializada por el supervisor de zona, profesor Bernandino Montoya. Desde entonces, el colegio ha formado generaciones de estudiantes comprometidos con el conocimiento y los valores, logrando egresar 27 promociones hasta la gestión 2024 y consolidándose como una institución educativa reconocida en la región.</p>
+          <img src="historia1.jpeg" alt="Historia 1" class="small-img">
+          <p>A lo largo de los años, el Colegio Eduardo Abaroa ha crecido en infraestructura, calidad y formación educativa. Su comunidad, integrada por maestros dedicados, estudiantes responsables y padres de familia comprometidos, ha trabajado unida para fortalecer la enseñanza y los valores. Gracias a este esfuerzo conjunto, la institución se ha consolidado como un pilar fundamental en la educación de la región, promoviendo el desarrollo integral de sus estudiantes y el orgullo de pertenecer a una comunidad que lleva con honor el nombre del héroe nacional Eduardo Abaroa.</p>
+        
+          <img src="per2.jpg" alt="Historia 2" class="small-img">
+        </section>
+
+        <section id="perfil" class="overlay-section">
+          <h2>Perfil y direcciones</h2>
+          <p>El Colegio Nacional Mixto Eduardo Abaroa se dedica a la formación integral de jóvenes, promoviendo valores, disciplina y responsabilidad. Su propósito es preparar estudiantes con conocimientos, habilidades y actitudes que les permitan enfrentar los retos del futuro, contribuyendo al desarrollo de su comunidad y del país con compromiso y respeto.
+               Dirección: Avenida del Maestro, Municipio de El Villar, Departamento de Chuquisaca, Bolivia.
+          </p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- OVERLAY MENU: ACTIVIDADES (ferias y juegos) -->
+  <div class="overlay" id="overlayActividades" aria-hidden="true">
+    <div class="overlay-panel">
+      <div class="overlay-header">
+        <input type="search" id="searchActiv" placeholder="Buscar actividades...">
+        <button class="close-overlay" data-close="overlayActividades">✕</button>
+      </div>
+
+      <div class="overlay-body">
+        <ul class="overlay-list">
+          <li><a href="ferias.html">Ferias (abrir página)</a></li>
+          <li><a href="juegos.html">Juegos y campeonatos (abrir página)</a></li>
+        </ul>
+
+        <section class="overlay-section">
+          <h2>Ferias y Juegos</h2>
+          <p>Selecciona "Ferias" o "Juegos" para ver detalles por años.</p>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <!-- SECCIÓN: CALENDARIO (enlace a página calendario) -->
+  <section id="calendario" class="calendar-section">
+    <h2>Calendario de actividades cívicas</h2>
+    <p>Pulsa el botón para ver el calendario completo.</p>
+    <a href="calendario.html" class="calendar-btn">Ver Calendario</a>
+  </section>
+
+  <!-- BANNER DE IMÁGENES (forma de banner) -->
+  <section class="image-banner">
+    <img src="banner1.jpeg" alt="Imagen banner 1">
+    <img src="banner2.jpeg" alt="Imagen banner 2">
+    <img src="banner3.jpeg" alt="Imagen banner 3">
+    <img src="banner4.jpeg" alt="Imagen banner 5">
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

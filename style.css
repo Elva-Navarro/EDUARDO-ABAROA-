@@ -1,0 +1,214 @@
+/* VARIABLES (gradientes y colores más suaves y llamativos) */
+:root{
+  --grad-celeste: linear-gradient(90deg,#00c6ff,#0072ff);  /* azul degradado */
+  --grad-rosado: linear-gradient(90deg,#ff758c,#ff7eb3);  /* rosado degradado */
+  --grad-verde: linear-gradient(90deg,#43e97b,#38f9d7);   /* verde degradado */
+  --blanco: #ffffff;
+  --texto: #222;
+  --fuente-base: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  --fuente-titulo: "Montserrat", "Poppins", sans-serif;
+  --fuente-acento: "Fredoka One", cursive;
+}
+
+/* RESET BÁSICO */
+*{box-sizing:border-box;}
+html, body{margin:0;padding:0;height:100%;}
+body{
+  font-family:var(--fuente);
+  color:var(--texto);
+  background:linear-gradient(180deg,var(--blanco) 0%, #f0f8ff 100%);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* TOPBAR */
+.topbar{
+  background:var(--blanco);
+  border-bottom:4px solid #00c6ff;
+  position:sticky;
+  top:0;
+  z-index:50;
+  box-shadow:0 2px 8px rgba(0,0,0,0.08);
+}
+.topbar-inner{
+  max-width:1100px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:12px;
+}
+.escudo{width:56px;height:56px;object-fit:contain}
+.titulo-ue{display:flex;flex-direction:column;font-weight:700}
+.titulo-ue .nombre{font-size:1rem;color:#ff758c;letter-spacing:1px}
+
+/* MENU */
+.menu-toggle{
+  background:var(--grad-celeste);
+  border:none;
+  padding:10px 14px;
+  border-radius:10px;
+  color:var(--blanco);
+  font-weight:700;
+  cursor:pointer;
+  transition:all 0.3s ease;
+}
+.menu-toggle:hover{
+  transform:scale(1.1) rotate(-2deg);
+  box-shadow:0 4px 20px rgba(0,0,0,0.2);
+}
+.menu-content{
+  position:absolute;right:0;top:50px;background:var(--blanco);border:1px solid #e8eefb;padding:8px;border-radius:8px;display:none;min-width:180px;
+  box-shadow:0 6px 18px rgba(0,0,0,0.12);
+}
+.menu-desplegable-top:hover .menu-content{display:block}
+.menu-content a{
+  display:block;padding:8px 10px;color:var(--texto);text-decoration:none;border-radius:6px;transition:all 0.3s ease;
+}
+.menu-content a:hover{
+  background:var(--grad-celeste);color:#fff;transform:translateX(6px) scale(1.02);
+}
+
+/* MAIN HERO */
+.main-hero{
+  min-height:70vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px;
+  background: linear-gradient(180deg,#00c6ff 0%, rgba(0,194,255,0.1) 100%);
+}
+.hero-title{
+  font-size:2.2rem;text-align:center;color:#ff758c;margin:0 0 28px;font-weight:800;
+  text-transform:uppercase;letter-spacing:1.5px;text-shadow:1px 1px 4px rgba(0,0,0,0.15);
+}
+
+/* BOTONES FULL WIDTH */
+.full-buttons{width:100%;max-width:900px;padding:0 16px;display:flex;flex-direction:column;gap:14px}
+.full-btn{
+  width:100%;display:block;padding:20px;
+  background:var(--grad-rosado);
+  border:none;
+  border-radius:12px;
+  font-size:1.05rem;font-weight:700;color:#fff;
+  text-align:center;cursor:pointer;
+  box-shadow:0 6px 20px rgba(255,117,140,0.5);
+  transition:all 0.35s ease;
+}
+.full-btn:hover{
+  transform:translateY(-4px) scale(1.05) rotate(-1deg);
+  box-shadow:0 12px 28px rgba(255,117,140,0.6);
+  background:linear-gradient(90deg,#ff4c6a,#ff85a2);
+}
+
+/* OVERLAY */
+.overlay{position:fixed;inset:0;display:none;background:rgba(0,0,0,0.5);z-index:80;overflow:auto;padding:40px}
+.overlay[aria-hidden="false"]{display:block}
+.overlay-panel{max-width:960px;margin:40px auto;background:var(--blanco);border-radius:12px;overflow:hidden;animation:fadeIn 0.4s ease}
+.overlay-header{display:flex;gap:8px;padding:12px;border-bottom:1px solid #eef6ff;align-items:center}
+.overlay-header input[type="search"]{flex:1;padding:10px;border-radius:10px;border:1px solid #e6f0ff;outline:none}
+.close-overlay{
+  background:var(--grad-rosado);color:var(--blanco);border:none;padding:8px 12px;border-radius:8px;cursor:pointer;
+  transition:all 0.3s ease;
+}
+.close-overlay:hover{
+  transform:scale(1.1) rotate(-2deg);
+  box-shadow:0 0 12px rgba(255,117,140,0.7);
+}
+
+/* LISTAS Y SECCIONES */
+.overlay-body{padding:18px}
+.overlay-list{list-style:none;padding:0;margin:0 0 12px}
+.overlay-list li{margin:8px 0}
+.overlay-list a{text-decoration:none;color:#00c6ff;font-weight:600;transition:all 0.3s ease}
+.overlay-list a:hover{color:#ff758c;transform:translateX(6px) scale(1.03);}
+.overlay-section{margin-top:18px}
+.overlay-section img{max-width:100%;border-radius:12px;margin:12px 0}
+
+/* SOLO IMÁGENES DE NUESTRO COLEGIO */
+.overlay-section img.small-img{
+  max-width:60%;
+  height:auto;
+  display:block;
+  margin:12px auto;
+}
+
+/* BIG BANNER BUTTON */
+.big-banner{width:100%;display:block;border:none;padding:28px 16px;background:var(--grad-celeste);font-size:1.1rem;font-weight:800;color:#fff;cursor:pointer;border-top:6px solid #ff758c;transition:all 0.3s ease;}
+.big-banner:hover{transform:translateY(-3px) scale(1.03) rotate(-1deg);box-shadow:0 8px 20px rgba(0,198,255,0.4);}
+
+/* ACTIVITIES - ACORDEÓN */
+.acc-toggle{width:100%;text-align:left;padding:12px 16px;background:#fff;border:none;font-weight:700;cursor:pointer;transition:all 0.35s ease;}
+.acc-toggle:hover{background:var(--grad-rosado);color:#fff;transform:scale(1.03) rotate(-1deg);}
+
+/* CALENDARIO */
+.calendar-btn{
+  display:inline-block;padding:12px 18px;
+  background:var(--grad-rosado);
+  color:#fff;text-decoration:none;border-radius:10px;font-weight:700;
+  transition:all 0.35s ease;
+}
+.calendar-btn:hover{
+  background:linear-gradient(90deg,#ff4c6a,#ff85a2);
+  transform:translateY(-2px) scale(1.05);
+}
+
+/* IMAGE BANNER */
+.image-banner{display:flex;gap:8px;padding:20px;overflow:auto}
+.image-banner img{height:160px;object-fit:cover;border-radius:12px;transition:all 0.35s ease}
+.image-banner img:hover{transform:scale(1.06) rotate(-1deg);box-shadow:0 8px 20px rgba(0,0,0,0.25);}
+
+/* ANIMACIONES */
+@keyframes fadeIn{
+  from{opacity:0;transform:translateY(-10px);}
+  to{opacity:1;transform:translateY(0);}
+}
+
+/* RESPONSIVE */
+@media (max-width:900px){
+  .hero-title{font-size:1.7rem}
+  .escudo{width:44px;height:44px}
+  .topbar-inner{padding:8px}
+  .image-banner img{height:120px}
+  .info-row .img-block img{width:100%}
+  .overlay-section img.small-img{max-width:80%}
+}
+
+/* === Sección: Calendario de actividades cívicas === */
+section h2, 
+section h3,
+section h4 {
+  text-align: center;
+}
+
+.calendario-section {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(180deg, #d0f0ff, #ffffff);
+  border-radius: 20px;
+}
+
+.calendario-section h2 {
+  font-family: "Poppins", "Comic Neue", "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  color: #ff4fa3;
+  text-shadow: 2px 2px 4px rgba(255, 150, 200, 0.6);
+  margin-bottom: 15px;
+}
+
+.calendario-section p {
+  font-family: "Nunito", "Open Sans", sans-serif;
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 25px;
+}
+
+.calendario-section .boton-calendario {
+  display: inline-block;
+  background: linear-gradient(90deg, #ff77a9, #ffbb66);
+  color: white;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 1.1rem;
+  text-decoration: none;
+  box-shadow: 0 5px 15px rgba(255, 150, 200, 0.5);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.calendario-section .boton-calendario:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(255, 150, 200, 0.7);
+}
